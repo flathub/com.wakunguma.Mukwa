@@ -35,7 +35,7 @@ modules:
     sources:
       - type: git
         url: https://github.com/snubwoody/mukwa.git
-        commit: b32dd75a74e6cdd872b325f847924a0eca8c8e11
+        commit: 0d806ce76c086ec5accfe8ef5b1ee4433c189035
       - type: file
         url: https://github.com/rust-skia/skia-binaries/releases/download/0.157.0/skia-binaries-30669978c3f39a73e8a7-x86_64-unknown-linux-gnu-ganesh-gl-jpegd-jpege-pdf-vulkan.tar.gz
         dest-filename: skia-binaries.tar.gz
